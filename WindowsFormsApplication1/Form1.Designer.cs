@@ -740,12 +740,11 @@
             this.descripciondepagina.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.descripciondepagina.Font = new System.Drawing.Font("Times New Roman", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.descripciondepagina.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.descripciondepagina.Location = new System.Drawing.Point(170, 305);
+            this.descripciondepagina.Location = new System.Drawing.Point(187, 419);
             this.descripciondepagina.Multiline = true;
             this.descripciondepagina.Name = "descripciondepagina";
             this.descripciondepagina.ReadOnly = true;
-            this.descripciondepagina.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.descripciondepagina.Size = new System.Drawing.Size(883, 275);
+            this.descripciondepagina.Size = new System.Drawing.Size(883, 161);
             this.descripciondepagina.TabIndex = 12;
             this.descripciondepagina.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
@@ -759,9 +758,9 @@
             this.botonavanzarfase6.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.botonavanzarfase6.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.botonavanzarfase6.Image = global::WindowsFormsApplication1.Properties.Resources.flecha_avanzar;
-            this.botonavanzarfase6.Location = new System.Drawing.Point(716, 356);
+            this.botonavanzarfase6.Location = new System.Drawing.Point(1068, 503);
             this.botonavanzarfase6.Name = "botonavanzarfase6";
-            this.botonavanzarfase6.Size = new System.Drawing.Size(474, 224);
+            this.botonavanzarfase6.Size = new System.Drawing.Size(150, 80);
             this.botonavanzarfase6.TabIndex = 11;
             this.botonavanzarfase6.UseVisualStyleBackColor = false;
             this.botonavanzarfase6.Click += new System.EventHandler(this.botonavanzarfase6_Click);
@@ -776,18 +775,18 @@
             this.botonretrocederfase6.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.botonretrocederfase6.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.botonretrocederfase6.Image = global::WindowsFormsApplication1.Properties.Resources.flecha_retroceder;
-            this.botonretrocederfase6.Location = new System.Drawing.Point(31, 356);
+            this.botonretrocederfase6.Location = new System.Drawing.Point(31, 503);
             this.botonretrocederfase6.Name = "botonretrocederfase6";
-            this.botonretrocederfase6.Size = new System.Drawing.Size(474, 224);
+            this.botonretrocederfase6.Size = new System.Drawing.Size(150, 80);
             this.botonretrocederfase6.TabIndex = 10;
             this.botonretrocederfase6.UseVisualStyleBackColor = false;
             this.botonretrocederfase6.Click += new System.EventHandler(this.botonretrocederfase6_Click);
             // 
             // imagenesgtavi
             // 
-            this.imagenesgtavi.Location = new System.Drawing.Point(79, 18);
+            this.imagenesgtavi.Location = new System.Drawing.Point(94, 18);
             this.imagenesgtavi.Name = "imagenesgtavi";
-            this.imagenesgtavi.Size = new System.Drawing.Size(716, 281);
+            this.imagenesgtavi.Size = new System.Drawing.Size(1053, 371);
             this.imagenesgtavi.TabIndex = 0;
             this.imagenesgtavi.TabStop = false;
             // 
@@ -797,13 +796,13 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ControlDark;
             this.ClientSize = new System.Drawing.Size(1249, 595);
-            this.Controls.Add(this.panel_Fase2);
             this.Controls.Add(this.Panel_Fase6);
             this.Controls.Add(this.Panel_Fase5);
             this.Controls.Add(this.Panel_Fase3);
             this.Controls.Add(this.Panel_Fase4);
             this.Controls.Add(this.panelPortada);
             this.Controls.Add(this.Panel_Fase1);
+            this.Controls.Add(this.panel_Fase2);
             this.ForeColor = System.Drawing.SystemColors.ActiveBorder;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
