@@ -131,9 +131,9 @@
             this.btnCargarArchivo.BackColor = System.Drawing.Color.SeaGreen;
             this.btnCargarArchivo.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCargarArchivo.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnCargarArchivo.Location = new System.Drawing.Point(31, 359);
+            this.btnCargarArchivo.Location = new System.Drawing.Point(40, 503);
             this.btnCargarArchivo.Name = "btnCargarArchivo";
-            this.btnCargarArchivo.Size = new System.Drawing.Size(607, 224);
+            this.btnCargarArchivo.Size = new System.Drawing.Size(250, 80);
             this.btnCargarArchivo.TabIndex = 2;
             this.btnCargarArchivo.Text = "Cargar archivo";
             this.btnCargarArchivo.UseVisualStyleBackColor = false;
@@ -147,9 +147,9 @@
             this.BtnAvanzarFase2.BackColor = System.Drawing.Color.SeaGreen;
             this.BtnAvanzarFase2.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.BtnAvanzarFase2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.BtnAvanzarFase2.Location = new System.Drawing.Point(611, 359);
+            this.BtnAvanzarFase2.Location = new System.Drawing.Point(951, 508);
             this.BtnAvanzarFase2.Name = "BtnAvanzarFase2";
-            this.BtnAvanzarFase2.Size = new System.Drawing.Size(607, 224);
+            this.BtnAvanzarFase2.Size = new System.Drawing.Size(250, 80);
             this.BtnAvanzarFase2.TabIndex = 3;
             this.BtnAvanzarFase2.Text = "Avanzar a la Fase 2";
             this.BtnAvanzarFase2.UseVisualStyleBackColor = false;
@@ -159,7 +159,7 @@
             // 
             this.fase1lectordearchivos.Font = new System.Drawing.Font("Times New Roman", 24F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.fase1lectordearchivos.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.fase1lectordearchivos.Location = new System.Drawing.Point(278, 12);
+            this.fase1lectordearchivos.Location = new System.Drawing.Point(438, 13);
             this.fase1lectordearchivos.Name = "fase1lectordearchivos";
             this.fase1lectordearchivos.Size = new System.Drawing.Size(308, 59);
             this.fase1lectordearchivos.TabIndex = 5;
@@ -171,7 +171,7 @@
             // 
             this.vistapreviafase1.Font = new System.Drawing.Font("Times New Roman", 18F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.vistapreviafase1.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.vistapreviafase1.Location = new System.Drawing.Point(326, 72);
+            this.vistapreviafase1.Location = new System.Drawing.Point(491, 72);
             this.vistapreviafase1.Name = "vistapreviafase1";
             this.vistapreviafase1.Size = new System.Drawing.Size(200, 31);
             this.vistapreviafase1.TabIndex = 4;
@@ -367,9 +367,9 @@
             this.EjecutarFase3.BackColor = System.Drawing.Color.SeaGreen;
             this.EjecutarFase3.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.EjecutarFase3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.EjecutarFase3.Location = new System.Drawing.Point(31, 359);
+            this.EjecutarFase3.Location = new System.Drawing.Point(17, 508);
             this.EjecutarFase3.Name = "EjecutarFase3";
-            this.EjecutarFase3.Size = new System.Drawing.Size(250, 70);
+            this.EjecutarFase3.Size = new System.Drawing.Size(250, 80);
             this.EjecutarFase3.TabIndex = 5;
             this.EjecutarFase3.Text = "Vaciar Canales";
             this.EjecutarFase3.UseVisualStyleBackColor = false;
@@ -380,9 +380,9 @@
             this.btnAvanzarFase4.BackColor = System.Drawing.Color.SeaGreen;
             this.btnAvanzarFase4.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAvanzarFase4.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnAvanzarFase4.Location = new System.Drawing.Point(611, 359);
+            this.btnAvanzarFase4.Location = new System.Drawing.Point(968, 508);
             this.btnAvanzarFase4.Name = "btnAvanzarFase4";
-            this.btnAvanzarFase4.Size = new System.Drawing.Size(250, 70);
+            this.btnAvanzarFase4.Size = new System.Drawing.Size(250, 80);
             this.btnAvanzarFase4.TabIndex = 6;
             this.btnAvanzarFase4.Text = "Avanzar a Fase 4";
             this.btnAvanzarFase4.UseVisualStyleBackColor = false;
@@ -394,12 +394,12 @@
             this.colaGuardadosFase3.Cursor = System.Windows.Forms.Cursors.Arrow;
             this.colaGuardadosFase3.Font = new System.Drawing.Font("Times New Roman", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.colaGuardadosFase3.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.colaGuardadosFase3.Location = new System.Drawing.Point(12, 91);
+            this.colaGuardadosFase3.Location = new System.Drawing.Point(12, 77);
             this.colaGuardadosFase3.Multiline = true;
             this.colaGuardadosFase3.Name = "colaGuardadosFase3";
             this.colaGuardadosFase3.ReadOnly = true;
             this.colaGuardadosFase3.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.colaGuardadosFase3.Size = new System.Drawing.Size(868, 118);
+            this.colaGuardadosFase3.Size = new System.Drawing.Size(1220, 165);
             this.colaGuardadosFase3.TabIndex = 2;
             this.colaGuardadosFase3.TextChanged += new System.EventHandler(this.colaGuardadosFase3_TextChanged);
             // 
@@ -409,23 +409,23 @@
             this.colaEliminadosFase3.Cursor = System.Windows.Forms.Cursors.Arrow;
             this.colaEliminadosFase3.Font = new System.Drawing.Font("Times New Roman", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.colaEliminadosFase3.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.colaEliminadosFase3.Location = new System.Drawing.Point(12, 234);
+            this.colaEliminadosFase3.Location = new System.Drawing.Point(12, 298);
             this.colaEliminadosFase3.Multiline = true;
             this.colaEliminadosFase3.Name = "colaEliminadosFase3";
             this.colaEliminadosFase3.ReadOnly = true;
             this.colaEliminadosFase3.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.colaEliminadosFase3.Size = new System.Drawing.Size(868, 118);
+            this.colaEliminadosFase3.Size = new System.Drawing.Size(1220, 165);
             this.colaEliminadosFase3.TabIndex = 4;
             this.colaEliminadosFase3.TextChanged += new System.EventHandler(this.colaEliminadosFase3_TextChanged);
             // 
             // guardadosfase3
             // 
             this.guardadosfase3.AutoSize = true;
-            this.guardadosfase3.Font = new System.Drawing.Font("Times New Roman", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.guardadosfase3.Font = new System.Drawing.Font("Times New Roman", 18F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guardadosfase3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.guardadosfase3.Location = new System.Drawing.Point(12, 72);
+            this.guardadosfase3.Location = new System.Drawing.Point(12, 46);
             this.guardadosfase3.Name = "guardadosfase3";
-            this.guardadosfase3.Size = new System.Drawing.Size(110, 19);
+            this.guardadosfase3.Size = new System.Drawing.Size(162, 28);
             this.guardadosfase3.TabIndex = 1;
             this.guardadosfase3.Text = "colaGuardados";
             this.guardadosfase3.Click += new System.EventHandler(this.guardadosfase3_Click);
@@ -433,11 +433,11 @@
             // eliminadosfase3
             // 
             this.eliminadosfase3.AutoSize = true;
-            this.eliminadosfase3.Font = new System.Drawing.Font("Times New Roman", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.eliminadosfase3.Font = new System.Drawing.Font("Times New Roman", 18F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.eliminadosfase3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.eliminadosfase3.Location = new System.Drawing.Point(12, 215);
+            this.eliminadosfase3.Location = new System.Drawing.Point(14, 257);
             this.eliminadosfase3.Name = "eliminadosfase3";
-            this.eliminadosfase3.Size = new System.Drawing.Size(114, 19);
+            this.eliminadosfase3.Size = new System.Drawing.Size(167, 28);
             this.eliminadosfase3.TabIndex = 3;
             this.eliminadosfase3.Text = "colaEliminados";
             this.eliminadosfase3.Click += new System.EventHandler(this.eliminadosfase3_Click);
@@ -449,7 +449,7 @@
             this.txtFase3.Cursor = System.Windows.Forms.Cursors.Arrow;
             this.txtFase3.Font = new System.Drawing.Font("Times New Roman", 27.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtFase3.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.txtFase3.Location = new System.Drawing.Point(143, 18);
+            this.txtFase3.Location = new System.Drawing.Point(313, 9);
             this.txtFase3.Multiline = true;
             this.txtFase3.Name = "txtFase3";
             this.txtFase3.ReadOnly = true;
@@ -478,13 +478,13 @@
             this.portadatxtnombres.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.portadatxtnombres.BackColor = System.Drawing.SystemColors.ControlLightLight;
             this.portadatxtnombres.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.portadatxtnombres.Font = new System.Drawing.Font("Times New Roman", 11.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.portadatxtnombres.Location = new System.Drawing.Point(16, 452);
+            this.portadatxtnombres.Font = new System.Drawing.Font("Times New Roman", 15.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.portadatxtnombres.Location = new System.Drawing.Point(16, 460);
             this.portadatxtnombres.Multiline = true;
             this.portadatxtnombres.Name = "portadatxtnombres";
             this.portadatxtnombres.ReadOnly = true;
             this.portadatxtnombres.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.portadatxtnombres.Size = new System.Drawing.Size(148, 116);
+            this.portadatxtnombres.Size = new System.Drawing.Size(284, 123);
             this.portadatxtnombres.TabIndex = 10;
             this.portadatxtnombres.Text = "Sebastian Guerrero\r\n C.I:31.649.517\r\n\r\nCésar Galvis\r\nC.I:31.841.935\r\n\r\n\r\n\r\n";
             this.portadatxtnombres.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
@@ -495,9 +495,9 @@
             this.BtnAvanzarFase1.BackColor = System.Drawing.SystemColors.ControlLightLight;
             this.BtnAvanzarFase1.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.BtnAvanzarFase1.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.BtnAvanzarFase1.Location = new System.Drawing.Point(938, 503);
+            this.BtnAvanzarFase1.Location = new System.Drawing.Point(922, 445);
             this.BtnAvanzarFase1.Name = "BtnAvanzarFase1";
-            this.BtnAvanzarFase1.Size = new System.Drawing.Size(252, 80);
+            this.BtnAvanzarFase1.Size = new System.Drawing.Size(290, 138);
             this.BtnAvanzarFase1.TabIndex = 9;
             this.BtnAvanzarFase1.Text = "Comenzar Fase 1";
             this.BtnAvanzarFase1.UseVisualStyleBackColor = false;
@@ -506,7 +506,7 @@
             // logoudoportada
             // 
             this.logoudoportada.Image = ((System.Drawing.Image)(resources.GetObject("logoudoportada.Image")));
-            this.logoudoportada.Location = new System.Drawing.Point(621, 12);
+            this.logoudoportada.Location = new System.Drawing.Point(867, 30);
             this.logoudoportada.Name = "logoudoportada";
             this.logoudoportada.Size = new System.Drawing.Size(148, 149);
             this.logoudoportada.TabIndex = 8;
@@ -520,12 +520,12 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.portadatxt2.BackColor = System.Drawing.SystemColors.ControlLightLight;
             this.portadatxt2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.portadatxt2.Font = new System.Drawing.Font("Times New Roman", 24F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.portadatxt2.Location = new System.Drawing.Point(226, 196);
+            this.portadatxt2.Font = new System.Drawing.Font("Times New Roman", 48F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.portadatxt2.Location = new System.Drawing.Point(182, 248);
             this.portadatxt2.Multiline = true;
             this.portadatxt2.Name = "portadatxt2";
             this.portadatxt2.ReadOnly = true;
-            this.portadatxt2.Size = new System.Drawing.Size(702, 217);
+            this.portadatxt2.Size = new System.Drawing.Size(885, 149);
             this.portadatxt2.TabIndex = 1;
             this.portadatxt2.Text = "ARCHIVOS LEONIDA\r\n(PILAS, COLAS Y BICOLAS)\r\n";
             this.portadatxt2.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
@@ -534,13 +534,13 @@
             // 
             this.portadatxt.BackColor = System.Drawing.SystemColors.ControlLightLight;
             this.portadatxt.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.portadatxt.Font = new System.Drawing.Font("Times New Roman", 11.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.portadatxt.Location = new System.Drawing.Point(79, 32);
+            this.portadatxt.Font = new System.Drawing.Font("Times New Roman", 15.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.portadatxt.Location = new System.Drawing.Point(123, 30);
             this.portadatxt.Multiline = true;
             this.portadatxt.Name = "portadatxt";
             this.portadatxt.ReadOnly = true;
             this.portadatxt.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.portadatxt.Size = new System.Drawing.Size(470, 116);
+            this.portadatxt.Size = new System.Drawing.Size(587, 161);
             this.portadatxt.TabIndex = 0;
             this.portadatxt.Text = "UNIVERSIDAD DE ORIENTE\r\nNÚCLEO NUEVA ESPARTA\r\n\r\nESCUELA DE INGENIERÍA Y CIENCIAS " +
     "APLICADAS\r\nDEPARTAMENTO DE INFORMÁTICA\r\nALGORITMOS Y ESTRUTURAS DE DATOS III\r\n\r\n" +
@@ -569,9 +569,9 @@
             this.EliminarcolaEliminadosFase4.BackColor = System.Drawing.Color.SeaGreen;
             this.EliminarcolaEliminadosFase4.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.EliminarcolaEliminadosFase4.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.EliminarcolaEliminadosFase4.Location = new System.Drawing.Point(31, 359);
+            this.EliminarcolaEliminadosFase4.Location = new System.Drawing.Point(35, 500);
             this.EliminarcolaEliminadosFase4.Name = "EliminarcolaEliminadosFase4";
-            this.EliminarcolaEliminadosFase4.Size = new System.Drawing.Size(250, 70);
+            this.EliminarcolaEliminadosFase4.Size = new System.Drawing.Size(250, 80);
             this.EliminarcolaEliminadosFase4.TabIndex = 5;
             this.EliminarcolaEliminadosFase4.Text = "Eliminar colaEliminados";
             this.EliminarcolaEliminadosFase4.UseVisualStyleBackColor = false;
@@ -582,9 +582,9 @@
             this.btnAvanzarFase5.BackColor = System.Drawing.Color.SeaGreen;
             this.btnAvanzarFase5.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAvanzarFase5.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnAvanzarFase5.Location = new System.Drawing.Point(611, 359);
+            this.btnAvanzarFase5.Location = new System.Drawing.Point(962, 503);
             this.btnAvanzarFase5.Name = "btnAvanzarFase5";
-            this.btnAvanzarFase5.Size = new System.Drawing.Size(250, 70);
+            this.btnAvanzarFase5.Size = new System.Drawing.Size(250, 80);
             this.btnAvanzarFase5.TabIndex = 6;
             this.btnAvanzarFase5.Text = "Avanzar a Fase 5";
             this.btnAvanzarFase5.UseVisualStyleBackColor = false;
@@ -596,23 +596,23 @@
             this.McolaEliminadosFase4.Cursor = System.Windows.Forms.Cursors.Arrow;
             this.McolaEliminadosFase4.Font = new System.Drawing.Font("Times New Roman", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.McolaEliminadosFase4.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.McolaEliminadosFase4.Location = new System.Drawing.Point(12, 91);
+            this.McolaEliminadosFase4.Location = new System.Drawing.Point(24, 95);
             this.McolaEliminadosFase4.Multiline = true;
             this.McolaEliminadosFase4.Name = "McolaEliminadosFase4";
             this.McolaEliminadosFase4.ReadOnly = true;
             this.McolaEliminadosFase4.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.McolaEliminadosFase4.Size = new System.Drawing.Size(868, 246);
+            this.McolaEliminadosFase4.Size = new System.Drawing.Size(1199, 384);
             this.McolaEliminadosFase4.TabIndex = 2;
             this.McolaEliminadosFase4.TextChanged += new System.EventHandler(this.McolaEliminadosFase4_TextChanged);
             // 
             // colaEliminadosFase4
             // 
             this.colaEliminadosFase4.AutoSize = true;
-            this.colaEliminadosFase4.Font = new System.Drawing.Font("Times New Roman", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.colaEliminadosFase4.Font = new System.Drawing.Font("Times New Roman", 17.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.colaEliminadosFase4.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.colaEliminadosFase4.Location = new System.Drawing.Point(12, 72);
+            this.colaEliminadosFase4.Location = new System.Drawing.Point(26, 63);
             this.colaEliminadosFase4.Name = "colaEliminadosFase4";
-            this.colaEliminadosFase4.Size = new System.Drawing.Size(114, 19);
+            this.colaEliminadosFase4.Size = new System.Drawing.Size(160, 26);
             this.colaEliminadosFase4.TabIndex = 1;
             this.colaEliminadosFase4.Text = "colaEliminados";
             this.colaEliminadosFase4.Click += new System.EventHandler(this.colaEliminadosFase4_Click);
@@ -624,7 +624,7 @@
             this.txtDestructorFase4.Cursor = System.Windows.Forms.Cursors.Arrow;
             this.txtDestructorFase4.Font = new System.Drawing.Font("Times New Roman", 27.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtDestructorFase4.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.txtDestructorFase4.Location = new System.Drawing.Point(143, 18);
+            this.txtDestructorFase4.Location = new System.Drawing.Point(284, 20);
             this.txtDestructorFase4.Multiline = true;
             this.txtDestructorFase4.Name = "txtDestructorFase4";
             this.txtDestructorFase4.ReadOnly = true;
@@ -654,9 +654,9 @@
             this.MostrarResumenFase5.BackColor = System.Drawing.Color.SeaGreen;
             this.MostrarResumenFase5.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.MostrarResumenFase5.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.MostrarResumenFase5.Location = new System.Drawing.Point(31, 359);
+            this.MostrarResumenFase5.Location = new System.Drawing.Point(31, 503);
             this.MostrarResumenFase5.Name = "MostrarResumenFase5";
-            this.MostrarResumenFase5.Size = new System.Drawing.Size(250, 70);
+            this.MostrarResumenFase5.Size = new System.Drawing.Size(250, 80);
             this.MostrarResumenFase5.TabIndex = 5;
             this.MostrarResumenFase5.Text = "Mostrar Resumen\r\n";
             this.MostrarResumenFase5.UseVisualStyleBackColor = false;
@@ -667,9 +667,9 @@
             this.btnAvanzarFase6.BackColor = System.Drawing.Color.SeaGreen;
             this.btnAvanzarFase6.Font = new System.Drawing.Font("Times New Roman", 15F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAvanzarFase6.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnAvanzarFase6.Location = new System.Drawing.Point(611, 359);
+            this.btnAvanzarFase6.Location = new System.Drawing.Point(968, 503);
             this.btnAvanzarFase6.Name = "btnAvanzarFase6";
-            this.btnAvanzarFase6.Size = new System.Drawing.Size(250, 70);
+            this.btnAvanzarFase6.Size = new System.Drawing.Size(250, 80);
             this.btnAvanzarFase6.TabIndex = 6;
             this.btnAvanzarFase6.Text = "Avanzar a Fase 6";
             this.btnAvanzarFase6.UseVisualStyleBackColor = false;
@@ -679,24 +679,24 @@
             // 
             this.txtResumenFase5.BackColor = System.Drawing.Color.SeaGreen;
             this.txtResumenFase5.Cursor = System.Windows.Forms.Cursors.Arrow;
-            this.txtResumenFase5.Font = new System.Drawing.Font("Times New Roman", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtResumenFase5.Font = new System.Drawing.Font("Times New Roman", 27.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtResumenFase5.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.txtResumenFase5.Location = new System.Drawing.Point(12, 124);
+            this.txtResumenFase5.Location = new System.Drawing.Point(40, 139);
             this.txtResumenFase5.Multiline = true;
             this.txtResumenFase5.Name = "txtResumenFase5";
             this.txtResumenFase5.ReadOnly = true;
             this.txtResumenFase5.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.txtResumenFase5.Size = new System.Drawing.Size(868, 213);
+            this.txtResumenFase5.Size = new System.Drawing.Size(1161, 352);
             this.txtResumenFase5.TabIndex = 2;
             // 
             // Resumencartelfase5
             // 
             this.Resumencartelfase5.AutoSize = true;
-            this.Resumencartelfase5.Font = new System.Drawing.Font("Times New Roman", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Resumencartelfase5.Font = new System.Drawing.Font("Times New Roman", 15.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Resumencartelfase5.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.Resumencartelfase5.Location = new System.Drawing.Point(364, 94);
+            this.Resumencartelfase5.Location = new System.Drawing.Point(555, 94);
             this.Resumencartelfase5.Name = "Resumencartelfase5";
-            this.Resumencartelfase5.Size = new System.Drawing.Size(70, 19);
+            this.Resumencartelfase5.Size = new System.Drawing.Size(90, 24);
             this.Resumencartelfase5.TabIndex = 1;
             this.Resumencartelfase5.Text = "Resumen";
             // 
@@ -707,7 +707,7 @@
             this.textBox2.Cursor = System.Windows.Forms.Cursors.Arrow;
             this.textBox2.Font = new System.Drawing.Font("Times New Roman", 27.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox2.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.textBox2.Location = new System.Drawing.Point(143, 18);
+            this.textBox2.Location = new System.Drawing.Point(294, 17);
             this.textBox2.Multiline = true;
             this.textBox2.Name = "textBox2";
             this.textBox2.ReadOnly = true;
@@ -796,13 +796,13 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ControlDark;
             this.ClientSize = new System.Drawing.Size(1249, 595);
+            this.Controls.Add(this.panelPortada);
+            this.Controls.Add(this.Panel_Fase1);
+            this.Controls.Add(this.panel_Fase2);
             this.Controls.Add(this.Panel_Fase6);
             this.Controls.Add(this.Panel_Fase5);
             this.Controls.Add(this.Panel_Fase3);
             this.Controls.Add(this.Panel_Fase4);
-            this.Controls.Add(this.panelPortada);
-            this.Controls.Add(this.Panel_Fase1);
-            this.Controls.Add(this.panel_Fase2);
             this.ForeColor = System.Drawing.SystemColors.ActiveBorder;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));

@@ -903,7 +903,7 @@ namespace WindowsFormsApplication1
         }
 
         
-        // EVENTOS VACIOS DEL DISENADOR
+        // EVENTOS VACIOS DEL DISENADOR. NO TOCAR """PELIGRO"""
   
         private void txtVistaPrevia_TextChanged(object sender, EventArgs e) { }
         private void Panel_Fase1_Paint(object sender, PaintEventArgs e) { }
